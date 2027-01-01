@@ -1,0 +1,5 @@
+*.kl3 -text
+*.csv -text
+*.jsonl -text
+*.py text eol=lf
+*.md text eol=lf
